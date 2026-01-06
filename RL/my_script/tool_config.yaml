@@ -48,7 +48,7 @@ tools:
 
   # - class_name: my_script.tools.search_tool.CustomSearchTool
   #   config:
-  #     retrieval_service_url: "https://idealab.alibaba-inc.com/api/v1/search/search"
+  #     retrieval_service_url: ""
   #     num_workers: 16
   #     rate_limit: 16
   #     timeout: 60
